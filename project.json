@@ -1,9 +1,13 @@
 {
   "name": "Miscift Text",
-  "status": "released",
+  "status": "live",
   "repository": "https://github.com/micianaron/text-miscift-public",
   "release": "v1.0.0",
   "benchmarks": "benchmarks/README.md",
   "releases": "https://github.com/micianaron/text-miscift-public/releases",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "website": "https://text.miscift.com/",
+  "tools": 7,
+  "guides": "https://text.miscift.com/guides",
+  "results": "https://text.miscift.com/benchmarks"
 }
