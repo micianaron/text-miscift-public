@@ -1,0 +1,69 @@
+# Miscift Text
+
+Count words, compare drafts and rehearse a speech in your browser.
+
+A writer checking a submission needs to know exactly what the editor counted. Text keeps the draft beside the numbers, so a paragraph can be tested without deleting the rest of the document. A speaker can then use that same writing to estimate a delivery time.
+
+The editor keeps a draft in memory. Remember draft saves only the upper draft in this browser until you turn it off or clear site data.
+
+Built by Mic Ian Aron.
+
+- [Editing tools](https://text.miscift.com/editing)
+- [Analysis tools](https://text.miscift.com/analysis)
+- [Word counter](https://text.miscift.com/word-counter)
+- [Compare drafts](https://text.miscift.com/compare-drafts)
+- [Find and replace](https://text.miscift.com/find-and-replace)
+- [Character counter](https://text.miscift.com/character-counter)
+- [Keyword frequency](https://text.miscift.com/keyword-frequency)
+- [Sentence length](https://text.miscift.com/sentence-length)
+- [Speech timer](https://text.miscift.com/speech-timer)
+- [All tools](https://text.miscift.com/tools)
+- [Todas las herramientas](https://text.miscift.com/tools-es)
+- [Tous les outils](https://text.miscift.com/tools-fr)
+- [Todas as ferramentas](https://text.miscift.com/tools-pt)
+- [Alle Werkzeuge](https://text.miscift.com/tools-de)
+- [About Miscift Text](https://text.miscift.com/about)
+- [Miscift Text documentation](https://text.miscift.com/docs)
+- [Miscift Text guides](https://text.miscift.com/guides)
+- [Miscift Text knowledge base](https://text.miscift.com/info)
+- [Privacy policy](https://text.miscift.com/privacy)
+- [Terms of service](https://text.miscift.com/terms)
+- [License and attribution](https://text.miscift.com/license)
+- [Contact Miscift Text](https://text.miscift.com/contact)
+- [Project status](https://text.miscift.com/status)
+- [Help and support](https://text.miscift.com/support)
+- [Security and compliance](https://text.miscift.com/security-and-compliance)
+- [Legal information](https://text.miscift.com/legal)
+- [Project principles](https://text.miscift.com/manifesto)
+- [Review guidelines](https://text.miscift.com/review-guidelines)
+- [Support Miscift Text](https://text.miscift.com/donate)
+- [Donation terms](https://text.miscift.com/donation-terms)
+- [Word limits and speech limits](https://text.miscift.com/comparisons)
+- [Miscift Text benchmarks](https://text.miscift.com/benchmarks)
+- [Countries and languages](https://text.miscift.com/countries)
+- [Check a draft against a word limit](https://text.miscift.com/video-check-a-draft-against-a-word-limit)
+- [Miscift Text media library](https://text.miscift.com/media-library)
+
+## Miscift Text knowledge base
+
+Project and scope A writer checking a submission needs to know exactly what the editor counted. Text keeps the draft beside the numbers, so a paragraph can be tested without deleting the rest of the document. A speaker can then use that same writing to estimate a delivery time. jsdiff compares two versions locally. The browser supplies its own word and sentence segmentation. A fallback based on letters and numbers is used when segmentation is unavailable. Storage and exports The editor keeps a draft in memory. Remember draft saves only the upper draft in this browser until you turn it off or clear site data. Download a plain text copy before clearing site storage. Turning off Remember draft removes the saved copy. Files already downloaded, clipboard history and backups stay under the control of your device. Word counter Word boundaries follow your browser. Check the rules of a submission form before relying on a count at the limit. Compare drafts Comparison runs on both complete versions. For long documents, compare one section at a time. Save exports only the upper draft. Find and replace Matching respects case. Leave the replacement empty to remove a phrase. There is no regular expression syntax. Character counter Some services count encoded bytes or UTF-16 units. A visible character can span several of either. New lines count toward the total. Keyword frequency The percentages use all possible sequences of the chosen length. Common words are kept and case is folded. Frequency cannot measure the quality of a draft. Sentence length A long sentence can be intentional. Abbreviations and headings can affect segmentation. The length indicator is an editing aid, not a reading grade. Speech timer Leave a blank line between paragraphs. Pauses at commas and audience interruptions are not timed. The rehearsal clock never uses a microphone. Machine-readable references Use the site index , complete reference or XML sitemap . Countries and languages describes the translation coverage.
+
+## Miscift Text documentation
+
+First steps Write or open a draft. Set the target under Word goal and select a passage to measure it separately. Open Word counter Tool reference Word counter — Write or open a draft. Set the target under Word goal and select a passage to measure it separately. Compare drafts — Keep the earlier draft above the toolbar and paste your revision in the second box. Find and replace — Enter the exact phrase to find and its replacement. Use Replace all, then check the draft before saving. Character counter — Check the character total, the count without spaces and the length of a selected passage. Keyword frequency — Choose single words, pairs or triples under Keyword frequency. The ten most frequent sequences appear first. Sentence length — Inspect the average and longest sentence, then read the excerpt aloud before deciding whether to split it. Speech timer — Choose a pace and a time limit. Enter a pause in seconds between paragraphs. Use Start rehearsal to compare the estimate with your delivery. Implementation jsdiff compares two versions locally. The browser supplies its own word and sentence segmentation. A fallback based on letters and numbers is used when segmentation is unavailable. Browser requirements Use a recent browser with JavaScript enabled. Local files are loaded only when selected. Clipboard actions may require permission. No account, API key or developer token is required. There is no hosted processing API. Reproduce a known result Try a paragraph with an apostrophe, a hyphen and a number. Compare the result before and after enabling the Markdown heading filter. If you have selected words, check the separate selection indicator rather than the total. If the result differs A file may include a byte order mark or use a legacy encoding. Save a copy in UTF-8 if accented characters appear corrupted. A protected clipboard can block Paste. The standard keyboard paste shortcut still works in the editor.
+
+## Countries and languages
+
+Language coverage The directory is available in English, Spanish, French, Portuguese and German. Tool controls, guides, policies and support are written in English. The menu changes the directory language only. Choose a directory English Español Français Português Deutsch Examples by region English can serve readers in Canada, India, Kenya, the United Kingdom and the United States. Spanish is available for readers in Spain, Mexico and Argentina, French for France, Canada and Senegal, Portuguese for Brazil and Portugal, and German for Austria, Germany and Switzerland. These are language examples, not country-specific endorsements or a guarantee of availability. Device differences The editor works with plain text. Formatting in a rich document, including tables and footnote markers, can change during a paste. Keep a copy of the original file and compare the exported text before replacing a draft.
+
+## Miscift Text guides
+
+What counts as one word? The counter uses the browser’s word boundaries where available. In English, “we’re” usually counts as one word and “well-lit” as two. A number can count as a word. Emoji count toward characters, with a joined family emoji normally counted once. A browser without segmentation support uses letters and numbers for words and Unicode code points for characters. Check an assignment limit Set the goal to 750 and select the introduction to see how much of that allowance it uses. A 150-word introduction leaves 600 words for the rest. Under Counting options, a line containing just References or Bibliography ends the count. A line starting with a Markdown heading marker can be skipped separately. Neither option deletes text. Fit a talk into a time slot At 120 words per minute, a 360-word talk takes three minutes before pauses. Four paragraphs with two seconds between them add six seconds. The speech timer shows the first word outside your target. Try speaking aloud with the rehearsal clock before deciding which sentence to cut. Compare two revisions Place the earlier version in the top box and the later version below. Changing “meet on Monday” to “meet on Friday” highlights both days. Comparison is case-sensitive and considers spaces. Saving exports the top draft as plain UTF-8 text. On a shared computer, turn off remembering before leaving. Go further Compare methods See the tools Knowledge base
+
+## Privacy policy
+
+Inside the tool The editor keeps a draft in memory. Remember draft saves only the upper draft in this browser until you turn it off or clear site data. jsdiff compares two versions locally. The browser supplies its own word and sentence segmentation. A fallback based on letters and numbers is used when segmentation is unavailable. On this device Download a plain text copy before clearing site storage. Turning off Remember draft removes the saved copy. Files already downloaded, clipboard history and backups stay under the control of your device. The colour theme is stored locally under miscift.theme. Clear site data in your browser settings to remove this choice. Browser extensions and system clipboard services may have their own access to what you enter. Requests to the website Opening a page requests HTML, scripts, fonts and images from the site host. Ordinary request information can include your IP address, browser, requested path and time. These pages include no advertising scripts or analytics trackers. The tool code does not post your entries to a processing server. When you leave the site Opening GitHub, X, a donation link or your mail application involves a separate service. Its own privacy rules apply. Sending an email shares the address and contents you provide. Use a fictional example for support. Questions For a question about an email or other information you sent directly, write to micianaron@gmail.com . Do not include private documents or passwords.
+
+## License and attribution
+
+Application source The source package for Miscift Text uses the GNU General Public License, version 3. The interface adapts Miscift’s shared navigation, styles, custom icon masks and background texture. Product-specific tools and examples live in this project’s own source tree. See the public repository for version history. GNU GPL version 3 Read the complete license . The bundled text includes the conditions for distributing copies, providing corresponding source and publishing changes. See sections 15 and 16 for the warranty and liability notices. Libraries and typefaces jsdiff compares two versions locally. The browser supplies its own word and sentence segmentation. A fallback based on letters and numbers is used when segmentation is unavailable. Overpass and Lato are distributed with their font licenses. Font Awesome Free icons are used with adjusted sizes and colours. Component credits . Bundled notices GPL-3.0.txt Lato-LICENSE.txt diff-license.txt fa-license.txt overpass-license.txt fontawesome-free-LICENSE.txt Brand and user material The code license does not grant an endorsement or the right to present a modified site as the official Miscift service. Review the rights for the project name, illustrations and material you import separately.

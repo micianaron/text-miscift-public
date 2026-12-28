@@ -1,0 +1,45 @@
+# Miscift Text
+
+Count words, compare drafts and rehearse a speech in your browser.
+
+A writer checking a submission needs to know exactly what the editor counted. Text keeps the draft beside the numbers, so a paragraph can be tested without deleting the rest of the document. A speaker can then use that same writing to estimate a delivery time.
+
+The editor keeps a draft in memory. Remember draft saves only the upper draft in this browser until you turn it off or clear site data.
+
+Built by Mic Ian Aron.
+
+- [Editing tools](https://text.miscift.com/editing)
+- [Analysis tools](https://text.miscift.com/analysis)
+- [Word counter](https://text.miscift.com/word-counter)
+- [Compare drafts](https://text.miscift.com/compare-drafts)
+- [Find and replace](https://text.miscift.com/find-and-replace)
+- [Character counter](https://text.miscift.com/character-counter)
+- [Keyword frequency](https://text.miscift.com/keyword-frequency)
+- [Sentence length](https://text.miscift.com/sentence-length)
+- [Speech timer](https://text.miscift.com/speech-timer)
+- [All tools](https://text.miscift.com/tools)
+- [Todas las herramientas](https://text.miscift.com/tools-es)
+- [Tous les outils](https://text.miscift.com/tools-fr)
+- [Todas as ferramentas](https://text.miscift.com/tools-pt)
+- [Alle Werkzeuge](https://text.miscift.com/tools-de)
+- [About Miscift Text](https://text.miscift.com/about)
+- [Miscift Text documentation](https://text.miscift.com/docs)
+- [Miscift Text guides](https://text.miscift.com/guides)
+- [Miscift Text knowledge base](https://text.miscift.com/info)
+- [Privacy policy](https://text.miscift.com/privacy)
+- [Terms of service](https://text.miscift.com/terms)
+- [License and attribution](https://text.miscift.com/license)
+- [Contact Miscift Text](https://text.miscift.com/contact)
+- [Project status](https://text.miscift.com/status)
+- [Help and support](https://text.miscift.com/support)
+- [Security and compliance](https://text.miscift.com/security-and-compliance)
+- [Legal information](https://text.miscift.com/legal)
+- [Project principles](https://text.miscift.com/manifesto)
+- [Review guidelines](https://text.miscift.com/review-guidelines)
+- [Support Miscift Text](https://text.miscift.com/donate)
+- [Donation terms](https://text.miscift.com/donation-terms)
+- [Word limits and speech limits](https://text.miscift.com/comparisons)
+- [Miscift Text benchmarks](https://text.miscift.com/benchmarks)
+- [Countries and languages](https://text.miscift.com/countries)
+- [Check a draft against a word limit](https://text.miscift.com/video-check-a-draft-against-a-word-limit)
+- [Miscift Text media library](https://text.miscift.com/media-library)

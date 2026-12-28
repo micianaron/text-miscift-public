@@ -1,17 +1,20 @@
 # Miscift Text
 
-Count words and characters, compare drafts and estimate speaking time.
+![Miscift Text](site/assets/banner.jpg)
 
-**Planned.** This is the official public project page. There is no released app or download yet.
+Count words, compare drafts and rehearse a speech in your browser.
 
-## Initial scope
+## Run locally
 
-Word count, character count and speaking time.
+Open site/index.html directly or serve the static tree with `python3 -m http.server 8421 --bind 127.0.0.1 --directory site` and visit http://127.0.0.1:8421/. Fonts, scripts, icons, illustrations and screenshots are bundled. No build step, API credentials or accounts are required. The preview and source copy intentionally block search indexing.
 
-## What we plan to test
+## Project structure
 
-Check word boundaries, Unicode characters and selection counts on original multilingual passages. We will publish the test data and limitations alongside results.
+- [Homepage](site/index.html), [searchable tools](site/tools.html) and [guides](site/guides.html).
+- [Tool logic](site/app.js), [route activation](site/activate.js), [navigation](site/navigation.js) and [styles](site/css/).
+- [Storage and privacy](site/privacy.html), [licenses](site/license.html) and [component notices](site/credits.txt).
+- [Verification and limitations](benchmarks/README.md). Run the local server above, install playwright-core 1.66.1 with Node 22 or later and run `node tests/run.mjs` using Chromium at /usr/bin/chromium. Tests use synthetic data.
 
-[Miscift](https://miscift.com/) · [Project releases](https://github.com/micianaron/text-miscift-public/releases) · [Miscift releases](https://miscift.com/#releases) · [Suggest a use case](https://github.com/micianaron/text-miscift-public/issues/new)
+## Source
 
-Please use invented examples in public issues. Keep personal information and private files out of reports.
+Application code uses the [GNU GPL version 3](LICENSE). See [notices](NOTICE.md). Font, library and icon terms are included separately. Use made-up examples in public reports. Do not claim that a modified copy is an official Miscift service.

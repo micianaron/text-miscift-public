@@ -1,8 +1,5 @@
-# Text roadmap
+# Miscift Text verification priorities
 
-1. Prototype word count, character count and speaking time using browser APIs.
-2. Test a complete task on phones and desktops with keyboard and touch controls.
-3. Check word boundaries, Unicode characters and selection counts on original multilingual passages.
-4. Publish reproducible results and a versioned release after review.
+Confirm word boundaries on the target languages. Compare short selections on mobile. Very large drafts can slow the browser.
 
-There is no announced launch date.
+[See measured checks](benchmarks/README.md).
