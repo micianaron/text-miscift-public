@@ -1,0 +1,30 @@
+{
+  "word-counter": [
+    "Tide chart / Low water / References / Map \u00b7 references excluded",
+    "4"
+  ],
+  "compare-drafts": [
+    "Gate seven \u2192 Gate eleven",
+    "eleven"
+  ],
+  "find-and-replace": [
+    "Replace pen with ink in \u201cpen pencil\u201d",
+    "ink inkcil"
+  ],
+  "character-counter": [
+    "e + combining acute accent, space, waving hand",
+    "3"
+  ],
+  "keyword-frequency": [
+    "red red red \u00b7 pairs",
+    "2 \u00b7 100.0%"
+  ],
+  "sentence-length": [
+    "One. Two words here.",
+    "3"
+  ],
+  "speech-timer": [
+    "Four words, two paragraphs, 60 wpm, 2 s pause, 4 s limit",
+    "Over time at word 3 \u201cCold\u201d"
+  ]
+}
