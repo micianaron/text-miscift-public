@@ -3,8 +3,8 @@ const $ = (id) => document.getElementById(id),
   all = (q) => [...document.querySelectorAll(q)],
   val = (id) => $(id).value,
   num = (id) => Number(val(id)),
-  on = (id, f) => $(id).addEventListener("click", f),
-  put = (id, v) => ($(id).textContent = v);
+  on = (id, f) => $(id)?.addEventListener("click", f),
+  put = (id, v) => $(id) && ($(id).textContent = v);
 const clock = (s) =>
   Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
 function download(name, data, type = "text/plain;charset=utf-8") {
@@ -31,24 +31,8 @@ function notice(s) {
   document.body.append(t);
   setTimeout(() => t.remove(), 3200);
 }
-function tabs(cb = () => {}) {
-  all("[data-tab]").forEach(
-    (b) =>
-      (b.onclick = () => {
-        all("[data-tab]").forEach((x) =>
-          x.setAttribute("aria-pressed", x === b),
-        );
-        all("[data-panel]").forEach(
-          (x) =>
-            (x.hidden = !x.dataset.panel.split(" ").includes(b.dataset.tab)),
-        );
-        cb(b.dataset.tab);
-      }),
-  );
-  all("[data-tab]")[0].click();
-}
 function read(id, fn) {
-  $(id).onchange = async () => {
+  if ($(id)) $(id).onchange = async () => {
     let f = $(id).files[0];
     if (!f) return;
     $(id).value = "";
@@ -61,6 +45,7 @@ function read(id, fn) {
     }
   };
 }
+const [task,variantId] = $("tool").dataset.route.split(":");
 const d = $("draft"),
   seg = (g) =>
     Intl.Segmenter ? new Intl.Segmenter(undefined, { granularity: g }) : null,
@@ -87,7 +72,7 @@ function line(id, a, b) {
   p.className = "line";
   v.textContent = b;
   p.append(a, v);
-  $(id).append(p);
+  $(id)?.append(p);
 }
 let last, mode, delay;
 try {
@@ -98,14 +83,14 @@ try {
 } catch {}
 function update() {
   let s = d.value;
-  if ($("refs").checked)
+  if ($("refs")?.checked)
     s = s.split(/^[ \t]*(?:#+\s*)?(references|bibliography)[ \t]*$/im)[0];
-  if ($("heads").checked) s = s.replace(/^#{1,6}[ \t].*$/gm, "");
+  if ($("heads")?.checked) s = s.replace(/^#{1,6}[ \t].*$/gm, "");
   const list = words(s),
     n = list.length,
     paras = s.split(/\n\s*\n/).filter((p) => p.trim()),
-    pace = Math.max(1, num("pace")),
-    pause = Math.max(0, num("pause")),
+    pace = Math.max(1, $("pace")?num("pace"):140),
+    pause = Math.max(0, $("pause")?num("pause"):1),
     time = (n * 60) / pace + Math.max(0, paras.length - 1) * pause;
   put("words", n);
   put("chars", count(s));
@@ -134,6 +119,7 @@ function update() {
   line("stats", "Paragraphs", paras.length);
   line("stats", "Reading · 230 wpm", clock(Math.ceil((n * 60) / 230)));
   line("stats", "Speaking · " + pace + " wpm", clock(Math.ceil(time)));
+  if($("goal")){
   const goal = Math.max(1, num("goal"));
   $("progress").max = goal;
   $("progress").value = n;
@@ -141,6 +127,8 @@ function update() {
     "left",
     n >= goal ? n - goal + " words over goal" : goal - n + " words to go",
   );
+  }
+  if($("phrase")){
   let m = new Map(),
     l = num("phrase"),
     a = list.map((x) => x.toLowerCase());
@@ -155,6 +143,8 @@ function update() {
       key,
       v + " · " + ((100 * v) / (n - l + 1)).toFixed(1) + "%",
     );
+  }
+  if($("target")){
   let elapsed = 0,
     j = 0,
     overflow = "";
@@ -170,6 +160,7 @@ function update() {
     elapsed += pause;
   }
   put("over", overflow || "Within your target.");
+  }
   if (mode === "diff") {
     put("diff", "");
     const changes = Diff.diffWordsWithSpace(d.value, val("second"), {
@@ -279,7 +270,4 @@ on("rehearse", () => {
     );
   }
 });
-tabs((t) => {
-  mode = t;
-  update();
-});
+mode=task;update();
