@@ -17,11 +17,12 @@ document.addEventListener('DOMContentLoaded',()=>{const basePath='',localized=n=
     }
     trigger.onclick = () => showSearch(search.hidden);
     field.oninput = () => {
+        const taskLookup={"word-counter.html":["count words in a 500 word essay","word count","essay length","check a 250 word abstract","word limit checker","submission limits","measure just the highlighted paragraph","selected text count","paragraph length","track progress toward a chapter target","writing goal","draft length"],"compare-drafts.html":["compare two versions of a cover letter","text diff","proofreading changes","find edits between pasted drafts","draft comparison","revision history","check two versions of an introduction","compare paragraphs","copy editing"],"find-and-replace.html":["replace a repeated name throughout a draft","replace all","bulk text edits","find an old spelling in a document","text search","spelling consistency"],"character-counter.html":["count characters in a short bio","character limit","profile length","measure a 160 character message","SMS length checker","text message size","measure a headline before publishing","letter count","headline length"],"keyword-frequency.html":["spot repeated words in an article","word frequency","vocabulary repetition","count mentions of a product name","keyword count","term occurrence","check common terms in meeting notes","repeated words","language patterns"],"sentence-length.html":["measure the length of each sentence","sentence counter","readability","spot long sentences before editing","sentence analysis","prose rhythm"],"speech-timer.html":["time a three minute wedding toast","speech length","public speaking","estimate a voiceover from a script","reading time aloud","narration pace","check a five minute presentation","talk timer","words per minute"]};
         const compact = text => text.normalize('NFD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
-        const query = compact(field.value);
+        const query = compact(field.value.trim().replace(/^(?:how do i|which browser tool can i use to)\s+/i,''));
         matches.replaceChildren();
         if (!query) return;
- const tools=misciftTools.filter(t=>[t.name,localized(t.name)].some(n=>compact(n).includes(query)));
+ const tools=misciftTools.filter(t=>[t.name,localized(t.name),...(taskLookup[t.path]||[])].some(n=>compact(n).includes(query)));
          for (const tool of tools) {
             const link = document.createElement('a');
             link.href = basePath + tool.path;
